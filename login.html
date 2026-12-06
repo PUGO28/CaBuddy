@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | CaBuddy</title>
+
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="stylesheet" href="Logins.css">
+</head>
+
+<body class="login-page">
+
+    <nav class="navbar">
+        <h2 class="logo">CaBuddy</h2>
+
+        <div class="nav-links">
+            <a href="signup.html">Sign Up</a>
+        </div>
+    </nav>
+
+
+    <main class="login-wrapper">
+
+        <div class="login-card">
+
+            <div class="login-header">
+                <h1>Welcome Back!</h1>
+
+                <p>Sign in to access your account.</p>
+            </div>
+
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+
+                <div class="login-input-group">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <div class="login-input-box">
+
+                        <input
+                            type="email"
+                            id="loginEmail"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="login-input-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <div class="login-input-box">
+
+                        <input
+                            type="password"
+                            id="loginPassword"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="togglePassword"
+                            class="password-toggle"
+                        >
+                            Show
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="login-options">
+
+                    <label class="remember-me">
+                        <input
+                            type="checkbox"
+                            id="rememberMe"
+                        >
+                        Remember Me
+                    </label>
+
+                    <a href="#" class="forgot-password">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <button
+                    type="submit"
+                    class="login-submit"
+                >
+                    Login
+                </button>
+
+                <p id="loginMessage"></p>
+
+
+                <div class="register-link">
+                    Don't have an account?
+                    <a href="signup.html">Sign Up</a>
+                </div>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+</html>

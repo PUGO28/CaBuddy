@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin | CaBuddy</title>
+    <link rel="icon" type="png" href="logo.png">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <header>
+        <h1>CaBuddy</h1>
+        <nav>
+            <a href="Home_Page.html">Home</a>
+            <a href="Animals.html">Animals</a>
+            <a href="report.html">Report</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="admin-container">
+
+        <h1>Admin Dashboard</h1>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Reports</h3>
+                <h2 id="totalReports">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <h2 id="pendingReports">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <h2 id="resolvedReports">0</h2>
+            </div>
+        </div>
+
+        <input type="text" id="searchInput"
+               placeholder="Search animal or location...">
+
+        <h2>Animal Reports</h2>
+
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Animal</th>
+                        <th>Type</th>
+                        <th>Report</th>
+                        <th>Location</th>
+                        <th>Reporter</th>
+                        <th>Contact</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="reportTable">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="emptyMessage"></p>
+
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

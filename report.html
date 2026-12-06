@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report an Animal | CaBuddy</title>
+    <link rel="icon" type="png" href="logo.png">
+    <link rel="stylesheet" href="report.css">
+</head>
+<body>
+
+    <header>
+        <h1> CaBuddy</h1>
+        <nav>
+            <a href="Home_Page.html">Home</a>
+            <a href="Animals.html">Animals</a>
+            <a href="report.html">Report</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="form-card">
+            <h1>Report an Animal</h1>
+            <p>Help us protect animals by submitting a report.</p>
+
+            <form id="reportForm">
+
+                <label>Animal Name (if known)</label>
+                <input type="text" id="animalName"
+                       placeholder="Enter animal name">
+
+                <label>Animal Type</label>
+                <select id="animalType" required>
+                    <option value="">Select animal</option>
+                    <option>Dog</option>
+                    <option>Cat</option>
+                </select>
+
+                <label>Report Type</label>
+                <select id="reportType" required>
+                    <option value="">Select report type</option>
+                    <option>Stray Animal</option>
+                    <option>Lost Animal</option>
+                    <option>Injured Animal</option>
+                </select>
+
+                <label>Location</label>
+                <input type="text" id="location"
+                       placeholder="Where did you see the animal?"
+                       required>
+
+                <label>Description</label>
+                <textarea id="description"
+                          placeholder="Describe the behavior of the animal"
+                          required></textarea>
+
+                <label>Vaccination Status</label>
+                <select id="vaccination" required>
+                    <option value="">Select vaccination status</option>
+                    <option value="Vaccinated">Vaccinated</option>
+                    <option value="Not Vaccinated">Not Vaccinated</option>
+                    <option value="Unknown">Unknown</option>
+                </select>
+
+                <label>Upload Animal Picture</label>
+                <input
+                    type="file"
+                    id="animalPicture"
+                    accept="image/*"
+                >
+
+                <div class="image-preview">
+                    <img id="previewImage" src="" alt="Animal Preview"
+                        style="display: none;">
+                </div>
+
+
+                <label>Your Name</label>
+                <input type="text" id="reporter"
+                       placeholder="Enter your name" required>
+
+                <label>Student Number</label>
+                <input type="text" id="studentNumber"
+                       placeholder="Enter your student number"
+                       required>
+
+                <button type="submit">Submit Report</button>
+
+            </form>
+
+            <p id="message"></p>
+        </div>
+    </main>
+
+    <script src="report.js"></script>
+</body>
+</html>
